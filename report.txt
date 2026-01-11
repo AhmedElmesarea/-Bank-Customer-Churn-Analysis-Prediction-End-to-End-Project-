@@ -1,0 +1,104 @@
+📊 Bank Customer Churn Analysis & Prediction (End-to-End Project)
+
+Have you ever wondered why customers decide to leave a bank?
+Is it about money, services, or something deeper like the overall customer experience?
+
+In this project, I worked on a dataset of 10,000 bank customers to understand real customer behavior and built an end-to-end data solution — from exploratory data analysis to machine learning prediction models deployed via a web interface and API.
+
+🔢 Data Overview
+
+Total Customers: 10,000
+
+Churned Customers: 2,037
+
+Retained Customers: 7,963
+
+Churn Rate: ≈ 20.4%
+
+Total Bank Balance: 765M
+
+Average Credit Score: ≈ 650
+➜ A moderate level that does not guarantee customer loyalty
+
+🌍 Geography Insights
+
+🇫🇷 France: Churn ≈ 16% → Relatively stable market
+
+🇩🇪 Germany: Churn ≈ 32% ❗ → Highest risk market
+
+🇪🇸 Spain: Churn ≈ 16.7% → Relatively stable
+
+📌 Germany represents the highest customer churn risk relative to its size
+
+💳 Credit Card Impact
+
+With or without a credit card → minimal difference in churn rate
+➜ Credit cards alone are not a strong loyalty factor
+
+⚡ Customer Activity
+
+Active customers: Churn ≈ 14%
+
+Inactive customers: Churn ≈ 27% ❗
+
+📌 Customer inactivity is the strongest driver of churn
+
+⏳ Tenure & 👤 Age
+
+Customer tenure shows no strong impact on churn
+
+Highest churn concentration in the 35–50 age group
+
+🧪 Machine Learning Models
+
+I experimented with multiple Machine Learning algorithms to compare performance and select the most reliable model for churn prediction:
+
+Logistic Regression
+
+Support Vector Machine (SVM)
+
+Decision Tree
+
+K-Nearest Neighbors (KNN)
+
+Random Forest
+
+AdaBoost
+
+Gradient Boosting
+
+XGBoost
+
+Naive Bayes
+
+📊 Each model was evaluated, and accuracy metrics were compared to identify the best-performing approach.
+
+🧠 Deployment & Tools
+
+Python for data analysis and modeling
+
+Machine Learning for customer churn prediction
+
+Flask for building the web interface
+
+REST API to connect the model with the frontend
+
+Dashboard to visualize insights and business metrics
+
+📌 Key Takeaways
+
+Primary reason for churn: Customer inactivity
+
+Highest-risk market: Germany
+
+Customer loyalty depends more on engagement than on financial value alone
+
+🎯 Business Recommendations
+
+Launch activation programs for inactive customers
+
+Run targeted retention campaigns in Germany
+
+Improve customer experience for the 35–50 age segment
+
+Focus on engagement strategies rather than relying only on banking products
